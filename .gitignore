@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+makefun-keypair.json
+credentials
+.env
